@@ -44,21 +44,27 @@ HttpClient 3版本和HttpClient 4版本差别还是很多大的，基本HttpClie
     任意的二进制数据 application/octet-stream 
 
 //1.使用默认的配置的httpclient
+      
       CloseableHttpClient client = HttpClients.createDefault(); 
 
 //2.使用get方法
+      
       HttpGet httpGet = new HttpGet(url); 
 
 //3.执行请求，获取响应
+      
       response = client.execute(httpGet); 
 
 //4.http状态码
+      
       response.getStatusLine().getStatusCode()
     
 //5.获取响应的实体内容
+      
       HttpEntity entity = response.getEntity();
 
 //6.打印获取实体内容
+      
       EntityUtils.toString(entity, "utf-8") 
 
 HttpClient编写程序流程总结
