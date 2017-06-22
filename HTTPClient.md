@@ -80,12 +80,12 @@ HttpClients是创建CloseableHttpClient的工厂，采用默认的配置来创�
 
 3.如果有请求参数的话，Get方法直接写在url后面，例如
 
-HttpGet httpget = new HttpGet（
+      HttpGet httpget = new HttpGet（
       “http://www.google.com/search?hl=zh-CN&q=httpclient&btnG=Google+Search&aq=f&oq=”）;
 
  或者使用setParameter来设置参数
 
-URI uri = new URIBuilder（）
+      URI uri = new URIBuilder（）
          .setScheme（“http”）
          .setHost（“www.google.com”）
          .setPath（“/ search”）
@@ -94,8 +94,8 @@ URI uri = new URIBuilder（）
          .setParameter（“aq”，“f”）
          .setParameter（“oq”，“”）
          。建立（）;
- HttpGet httpget = new HttpGet（uri）;
- System.out.println（httpget.getURI（））;
+      HttpGet httpget = new HttpGet（uri）;
+      System.out.println（httpget.getURI（））;
 
 stdout>
 
@@ -113,9 +113,9 @@ post方法用setEntity(HttpEntity entity)方法来设置请求参数。
 
 5.获取请求结果。
 
-        调用CloseableHttpResponse的getAllHeaders()、getHeaders(String name)等方法可获取服务器的响应头；调用CloseableHttpResponse的getEntity()方法可获取HttpEntity对象，该对象包装了服务器的响应内容。程序可通过该对象获取服务器的响应内容。
+调用CloseableHttpResponse的getAllHeaders()、getHeaders(String name)等方法可获取服务器的响应头；调用CloseableHttpResponse的getEntity()方法可获取HttpEntity对象，该对象包装了服务器的响应内容。程序可通过该对象获取服务器的响应内容。
 
- HttpEntity entity = response.getEntity();
+      HttpEntity entity = response.getEntity();
             //5.将其打印到显示器上面
              //方法一：使用EntityUtils
               /*
@@ -153,7 +153,7 @@ post方法用setEntity(HttpEntity entity)方法来设置请求参数。
 
 如果是使用EntityUtils来处理实体的使用    EntityUtils.consume(entity)来释放资源，可以看得到该函数源码为：
 
- public static void consume(final HttpEntity entity) throws IOException {
+      public static void consume(final HttpEntity entity) throws IOException {
         if (entity == null) {
             return;
         }
@@ -171,12 +171,12 @@ post方法用setEntity(HttpEntity entity)方法来设置请求参数。
 
 如果是使用InputStream来处理实体的，释放代码如下
 
-CloseableHttpClient httpclient = HttpClients.createDefault（）;
- HttpGet httpget = new HttpGet（“http：// localhost /”）;
- CloseableHttpResponse response = httpclient.execute（httpget）;
-try{
-     HttpEntity entity = response.getEntity（）;
-     if（entity！= null）{
+      CloseableHttpClient httpclient = HttpClients.createDefault（）;
+      HttpGet httpget = new HttpGet（“http：// localhost /”）;
+      CloseableHttpResponse response = httpclient.execute（httpget）;
+      try{
+      HttpEntity entity = response.getEntity（）;
+      if（entity！= null）{
          InputStream instream = entity.getContent（）;
         try{
              //做一些有用的事情
