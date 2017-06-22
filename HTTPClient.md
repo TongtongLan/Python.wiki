@@ -44,22 +44,22 @@ HttpClient 3版本和HttpClient 4版本差别还是很多大的，基本HttpClie
     任意的二进制数据 application/octet-stream 
 
 //1.使用默认的配置的httpclient
-CloseableHttpClient client = HttpClients.createDefault(); 
+      CloseableHttpClient client = HttpClients.createDefault(); 
 
 //2.使用get方法
-HttpGet httpGet = new HttpGet(url); 
+      HttpGet httpGet = new HttpGet(url); 
 
 //3.执行请求，获取响应
-response = client.execute(httpGet); 
+      response = client.execute(httpGet); 
 
 //4.http状态码
-response.getStatusLine().getStatusCode()
+      response.getStatusLine().getStatusCode()
     
 //5.获取响应的实体内容
-HttpEntity entity = response.getEntity();
+      HttpEntity entity = response.getEntity();
 
 //6.打印获取实体内容
-EntityUtils.toString(entity, "utf-8") 
+      EntityUtils.toString(entity, "utf-8") 
 
 HttpClient编写程序流程总结
 
@@ -163,7 +163,7 @@ post方法用setEntity(HttpEntity entity)方法来设置请求参数。
                 instream.close();
             }
         }
-}
+      }
 
 其实还是通过关闭inputStream，然后最后我们再关闭CloseableHttpResponse就可以了
 
@@ -183,10 +183,10 @@ post方法用setEntity(HttpEntity entity)方法来设置请求参数。
          } finally {
              intream.close（）;
          }}
-     }}
- } finally {
+       }}
+      } finally {
      response.close（）;
- }}
+    }}
 
 关闭内容流和关闭响应之间的区别是：前者将尝试通过消耗实体内容来保持底层连接活动，而后者立即关闭并丢弃连接
 
