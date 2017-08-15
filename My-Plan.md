@@ -2,6 +2,14 @@
 
 会编程
 
+## Python
+
+《Python 学习手册》
+
+《Python cookbook》
+
+## Java
+
 # 业务性能
 
 ##  基础能力：
