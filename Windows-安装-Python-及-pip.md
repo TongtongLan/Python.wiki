@@ -1,0 +1,1 @@
+[windows下面安装Python和pip终极教程](http://www.cnblogs.com/yuanzm/p/4089856.html)
