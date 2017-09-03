@@ -1,3 +1,7 @@
+[图解HTTP（上）](http://www.cnblogs.com/xing901022/p/4309840.html)
+
+[图解HTTP（下）](http://www.cnblogs.com/xing901022/p/4311987.html)
+
 HTTP+加密+认证+完整性保护=HTTPS
 
 http有几个缺点：
