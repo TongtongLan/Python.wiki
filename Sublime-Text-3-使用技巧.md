@@ -2,6 +2,8 @@
 
 ## Java 环境配置
 
+[Linux下用Sublime-Text3编译输出Java文件](http://www.cnblogs.com/rossoneri/p/4378339.html)
+
 1. Preferences --> Browse Packages -->
 
 　　在该文件夹下新建build文件如: MyjavaC.sublime-build, 粘贴以下代码：
