@@ -4,4 +4,4 @@
 
 [JDK的快速排序算法实现DualPivotQuicksort](http://blog.csdn.net/Lnho2015/article/details/50669816)
 
-[JDK DualPivotQuicksort 源码解析](http://www.tuicool.com/articles/BfY7Nz)
+**[JDK DualPivotQuicksort 源码解析](http://www.tuicool.com/articles/BfY7Nz)**
