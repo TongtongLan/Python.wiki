@@ -85,3 +85,7 @@ _**注意：异常和错误的区别：异常能被程序本身可以处理，�
 　　按照Java惯例，我们是不应该是实现任何新的Error子类的！
 
 _**对于上面的3种结构，我们在抛出异常或错误时，到底该哪一种？《Effective Java》中给出的建议是：对于可以恢复的条件使用被检查异常，对于程序错误使用运行时异常。**_
+
+# 常见异常
+
+[OutOfMemoryError和StackOverflowError](http://arthur503.github.io/blog/2013/10/10/Java-OutOfMemoryError-and-StackOverflowError.html)
