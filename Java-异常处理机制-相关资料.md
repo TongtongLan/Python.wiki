@@ -8,3 +8,5 @@
 
 [异常以及异常处理框架探析](https://www.ibm.com/developerworks/cn/java/j-lo-exceptionframework/index.html)
 
+[如何优雅的处理异常（java）？](https://www.zhihu.com/question/28254987)
+
