@@ -1,0 +1,1 @@
+[Linux 操作MySQL常用命令行](http://www.cnblogs.com/summergarden/archive/2013/03/07/2948372.html)
