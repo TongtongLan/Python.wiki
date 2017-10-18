@@ -1,0 +1,1 @@
+[ bash下. : () {} [] [[]] (())的解释](http://blog.chinaunix.net/uid-20380484-id-1692999.html)
