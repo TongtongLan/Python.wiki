@@ -20,3 +20,16 @@ jvm 结构
 [深入理解Java类加载器(一)：Java类加载原理解析 ](http://blog.csdn.net/justloveyou_/article/details/72217806)
 
 [类加载器的工作原理](http://www.importnew.com/6581.html)
+
+
+***GC
+
+[JDK6和JDK7中的substring()方法](http://www.importnew.com/7418.html)
+
+[什么是内存泄漏](http://www.importnew.com/8715.html)
+
+[详解java垃圾回收机制(转)及finalize方法](https://my.oschina.net/u/2297250/blog/383407)
+
+[java finalize方法总结、GC执行finalize的过程](bijian1013.iteye.com/blog/2288223)
+
+[Java的内存泄漏](https://www.ibm.com/developerworks/cn/java/l-JavaMemoryLeak/)
