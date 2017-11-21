@@ -2,6 +2,14 @@
 
 [Java:对象创建和初始化过程](http://zhangjunhd.blog.51cto.com/113473/17124/)
 
+[Java初始化顺序](http://www.cnblogs.com/miniwiki/archive/2011/03/25/1995615.html)
+
+[解析 Java 类和对象的初始化过程](https://www.ibm.com/developerworks/cn/java/j-lo-clobj-init/index.html)
+
+[Java类初始化顺序](https://segmentfault.com/a/1190000004527951)
+
+[java中类的加载顺序介绍(ClassLoader)](http://blog.csdn.net/eff666/article/details/52203406)
+
 当一个对象被创建之后，虚拟机会为其分配内存，主要用来存放对象的实例变量及其从超类继承过来的实例变量(即使这些从超类继承过来的实例变量有可能被隐藏也会被分配空间)。在为这些实例变量分配内存的同时，这些实例变量也会被赋予默认值。
 
 > 在内存分配完成之后，java的虚拟机就会开始对新创建的对象执行初始化操作，因为java规范要求在一个对象的引用可见之前需要对其进行初始化。
