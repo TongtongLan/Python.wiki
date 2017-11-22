@@ -59,3 +59,9 @@ private内部类给类的设计者提供了一种途径，通过这种方式是�
 [Java内部类](http://www.cnblogs.com/yaoyinglong/p/Java%E5%86%85%E9%83%A8%E7%B1%BB-%E8%AF%AD%E6%B3%95%E7%AF%87.html)
 
 [java提高篇(八)----详解内部类](https://www.cnblogs.com/chenssy/p/3388487.html)
+
+[Java内部类的使用小结](http://android.blog.51cto.com/268543/384844)
+
+[java提高篇(十)-----详解匿名内部类](http://www.cnblogs.com/chenssy/p/3390871.html)
+
+[java提高篇(九)-----实现多重继承](http://www.cnblogs.com/chenssy/p/3389027.html)
