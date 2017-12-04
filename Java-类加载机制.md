@@ -1,3 +1,5 @@
+[Java类、实例的初始化顺序](http://biaobiaoqi.github.io/blog/2013/09/22/java-initialization/)
+
 [Java系列笔记(1) - Java 类加载与初始化](http://www.cnblogs.com/zhguang/archive/2013/06/25/3154584.html)
 
 [Java对象初始化详解](http://mysun.iteye.com/blog/1596959)
