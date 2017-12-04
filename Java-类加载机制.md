@@ -1,3 +1,5 @@
+[Java系列笔记(1) - Java 类加载与初始化](http://www.cnblogs.com/zhguang/archive/2013/06/25/3154584.html)
+
 [Java对象初始化详解](http://mysun.iteye.com/blog/1596959)
 
 [Java:对象创建和初始化过程](http://zhangjunhd.blog.51cto.com/113473/17124/)
